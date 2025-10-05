@@ -1,0 +1,49 @@
+6.แผนการรายงาน
+
+1)Generate Report.txt
+
+Spark Booking system - Summary Report (Simple)
+
+Generated At    : 2025-10-05 01:08:25 (+07:00)
+
+App Version     : 1.0
+
+Endianness      : Little-Endian
+
+Encoding        : UTF-8 (fixed-length)
+
++------------+----------------+----------+----------------+--------------------+--------------+----------+----------+------------+--------------------+
+| Request ID |      Room      | Capacity |   Student ID   |      Student       | Request Date |  Start   |   End    |   Status   |        Note        |
++------------+----------------+----------+----------------+--------------------+--------------+----------+----------+------------+--------------------+
+|          1 | spark          |        8 | 123            | jim                | 2025-09-26 0 | 11:20    | 11:30    | Completed  | -                  |
+|          2 | spark2         |        2 | 123            | jim                | 2025-09-26 0 | 11:50    | 12:50    | Completed  | -                  |
+|          3 | Unknown        |      N/A | 6806022510603  | somchai            | 2025-09-28 1 | 11:50    | 12:50    | Completed  | -                  |
+|          4 | spark          |        8 | 123            | jim                | 2025-09-28 1 | 11:20    | 11:30    | Rejected   | -                  |
+|          5 | spark          |        8 | 6806022510602  | suthiphong         | 28 Sep 2025  | 12:50    | 14:40    | Approved   | -                  |
+|          6 | spark2         |        2 | 123            | jim                | 4 Oct 2025 1 | 12:20    | 13:20    | Pending    | -                  |
+|          7 | spark2         |        2 | 123            | jim                | 4 Oct 2025 1 | 12:20    | 13:20    | Pending    | -                  |
+|          8 | spark2         |        2 | 123            | jim                | 4 Oct 2025 2 | 12:20    | 13:30    | Pending    | -                  |
+|          9 | spark2         |        2 | 123            | jim                | 5 Oct 2025 0 | 12:35    | 13:00    | Pending    | -                  |
++------------+----------------+----------+----------------+--------------------+--------------+----------+----------+------------+--------------------+
+
+
+Summary (ข้อมูลสรุปทั้งหมด)
+
+    - Total Room        :    4
+    - Active Room       :    2
+    - Maintenance       :    1
+    - Currently Booking :    0
+    - Available Now     :    2
+
+Users (นักเรียนเจ้าหน้าที่)
+
+    - Total Users       :    7
+    - Officer           :    1
+    - Student           :    6
+
+
+Reservations (คำขอของ)
+
+    - Total Reservations:    9
+    - Fail Request      :    1
+    - Success           :    8
